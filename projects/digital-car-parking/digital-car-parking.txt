@@ -1,0 +1,23 @@
+order: 5
+title: Digital Car Parking System
+footer_title: Digital Car Parking
+category: Course project · Embedded systems
+summary: An automatic parking system that uses IR sensors to handle vehicle entry and exit and keep track of free slots.
+
+[photos]
+parking-01.jpg | Four-slot parking model with IR sensors
+parking-02.jpg | Display and indicator-light circuit
+
+[details]
+I developed an automatic car parking system that uses IR sensors to automate vehicle entry and exit in a parking lot. Each bay has a sensor, so the system can tell which slots are taken.
+Seven-segment displays and indicator lights show the parking status. This keeps vehicle tracking efficient and reduces manual work.
+Supervisor: Md. Ashiquzzaman, Associate Professor, Department of Electrical and Electronic Engineering, American International University-Bangladesh.
+
+[features]
+IR sensors automate vehicle entry and exit
+Tracks vehicles and free slots efficiently
+Displays and lights show parking status
+Reduces manual work
+
+[tools]
+IR sensors, Seven-segment display, LED indicators, Embedded systems

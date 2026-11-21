@@ -1,0 +1,24 @@
+order: 6
+title: Design and Implementation of an Automated Unified Smart Farm System
+footer_title: Unified Smart Farm
+category: Course project · Arduino
+summary: A low-cost smart farm built on an Arduino UNO with RFID access control, automatic livestock feeding and soil moisture-based irrigation.
+
+[photos]
+unified-farm-01.jpg | Front view with LCD, RFID reader and ultrasonic sensor
+unified-farm-02.jpg | Controller wiring with the feeder funnel on top
+
+[details]
+I designed and implemented a low-cost automated smart farming system that combines several sensors, actuators and an Arduino UNO microcontroller to manage essential farming activities.
+The system provides RFID-based access control, automatic livestock feeding and soil moisture-based irrigation with minimal human intervention.
+The project aims to improve farm security, reduce resource wastage and keep farming operations efficient and reliable through automation.
+Course Teacher: Mr. Abu Hena Muhammad Shatil, Associate Professor, Department of Electrical and Electronic Engineering, American International University-Bangladesh.
+
+[features]
+RFID-based access control for farm security
+Automatic livestock feeding
+Soil moisture-based irrigation
+Low-cost design on an Arduino UNO
+
+[tools]
+Arduino UNO, RFID, Ultrasonic sensor, LCD display, Soil moisture sensor

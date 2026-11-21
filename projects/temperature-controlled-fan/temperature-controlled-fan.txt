@@ -1,0 +1,22 @@
+order: 4
+title: Temperature Controlled Cooling Fan
+footer_title: Temperature Controlled Fan
+category: Course project · Analog electronics
+summary: A cooling fan that adjusts its operation to the surrounding heat level using a temperature sensor.
+
+[photos]
+cooling-fan-01.jpg | Fan connected to the breadboard circuit beside the hand-drawn design
+
+[details]
+I developed a temperature-controlled cooling fan that adjusts its operation automatically based on the surrounding heat level. A temperature sensor reads the conditions and the circuit decides how the fan should respond.
+The result is better energy efficiency and suitable cooling without anyone switching the fan on or off.
+Supervisor: Dr. Md. Kabiruzzaman, Associate Professor, Department of Electrical and Electronic Engineering, American International University-Bangladesh.
+
+[features]
+Responds automatically to surrounding temperature
+Uses a temperature sensor for control
+Saves energy by running only when needed
+Gives suitable cooling with no manual control
+
+[tools]
+Temperature sensor, Breadboard circuit, DC fan, Analog electronics

@@ -1,0 +1,22 @@
+order: 3
+title: Solar Powered Automatic Water Sprayer for Tree
+footer_title: Solar Water Sprayer
+category: Course project · Renewable energy
+summary: A solar-powered sprayer that senses soil moisture and waters a tree automatically, so no one has to do it by hand.
+
+[photos]
+solar-sprayer-01.jpg | Solar panel, relay module and battery on the breadboard with a multimeter check
+
+[details]
+I designed and built a solar-powered automatic water sprayer that detects soil moisture and starts watering without manual intervention. The aim was to make watering more efficient while keeping plants consistently hydrated.
+The system runs on renewable energy. A solar panel charges the battery while a relay module switches the sprayer when the soil needs water. I used a multimeter to check voltages on the circuit while testing.
+Supervisor: Bishwajit Banik Pathik, Assistant Professor, Department of Electrical and Electronic Engineering, American International University-Bangladesh.
+
+[features]
+Detects soil moisture and activates watering automatically
+Powered by a solar panel and battery
+Improves water efficiency with no manual work
+Keeps plant hydration consistent
+
+[tools]
+Solar panel, Soil moisture sensor, Relay module, Battery, Multimeter

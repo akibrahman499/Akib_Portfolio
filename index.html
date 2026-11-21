@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#FAF6F2">
+<title>Home | Akib Rahman</title>
+<meta name="description" content="E-portfolio of Akib Rahman, Final-year Electrical and Electronic Engineering student at AIUB.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='3' y='3' width='26' height='26' rx='8' fill='%23B6573F'/%3E%3Ctext x='16' y='21' text-anchor='middle' font-family='Arial' font-size='13' font-weight='700' fill='%23FAF6F2'%3EAR%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<div id="progress"></div>
+<header class="nav">
+<div class="wrap nav-in">
+<a class="logo" href="index.html"><span class="logo-mark">AR</span>Akib Rahman</a>
+<input type="checkbox" id="menuToggle" class="menu-check" aria-label="Toggle navigation menu">
+<label for="menuToggle" class="menu-btn"><span></span><span></span><span></span></label>
+<nav id="menu">
+<ul>
+<li><a href="index.html" class="active">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="projects.html">Projects</a></li>
+<li><a href="experience.html">Experience</a></li>
+<li><a href="resume.html">Resume</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+</nav>
+</div>
+</header>
+<main>
+<section class="wrap hero">
+<div class="hero-copy">
+<h1>Akib Rahman<span class="hero-period">.</span></h1>
+<p class="hero-role">Final-year Electrical and Electronic Engineering student <span>· Expected 2027</span></p>
+<p class="hero-text">I learn about digital design and embedded systems by building projects and explaining what I find along the way.</p>
+<div class="btn-row"><a class="btn primary" href="projects.html">Explore projects <span aria-hidden="true">→</span></a><a class="btn" href="resume.html">View CV</a></div>
+</div>
+<div class="photo-wrap"><div class="photo-frame"><img src="assets/akib-rahman.jpg" alt="Portrait of Akib Rahman" fetchpriority="high"></div></div>
+</section>
+<section class="wrap intro-feature" aria-labelledby="intro-title">
+<div class="intro-feature-copy"><p class="section-kicker">Meet Akib</p><h2 id="intro-title">A little about me, in my own words.</h2><p>I talk about what drew me to engineering and what I enjoy about building things.</p></div>
+<div class="intro-feature-player"><div class="intro-player-heading"><span>PERSONAL INTRODUCTION</span><span>VIDEO / AUDIO</span></div><video controls playsinline preload="metadata" poster="assets/akib-rahman.jpg" aria-label="Introduction video from Akib Rahman"><source src="assets/Akib_Rahman_Intro.mp4" type="video/mp4"><p>Your browser does not support this video. <a href="assets/Akib_Rahman_Intro.mp4">Download the introduction video</a>.</p></video><p class="intro-player-note">Use the video controls to play and adjust the sound.</p></div>
+</section>
+<section class="wrap section" aria-labelledby="snapshot-title"><div class="snapshot">
+<div class="snapshot-copy"><p class="section-kicker">A quick introduction</p><h2 id="snapshot-title">I enjoy figuring out how an idea can become a working system.</h2><p>My capstone brings machine learning together with Raspberry Pi 5 and ESP32-based hardware. It has made me more interested in the choices that help engineering solve practical problems.</p><a class="text-link" href="about.html">More about my approach <span aria-hidden="true">→</span></a></div>
+<div class="snapshot-stats">
+<div class="snapshot-stat"><b>3.66</b><span>CGPA at AIUB</span></div>
+<div class="snapshot-stat"><b>2027</b><span>expected graduation</span></div>
+<div class="snapshot-stat"><b>6</b><span>documented projects</span></div>
+</div></div></section>
+<section class="wrap section interests-section"><div class="section-head"><p class="section-kicker">What I am exploring</p><h2>Areas that keep me curious</h2><p>These interests have grown through coursework and team projects. They are also the questions I want to keep exploring.</p></div><div class="grid">
+<article class="card interest"><span class="interest-index">01</span><h3>Digital design</h3><p>I enjoy figuring out how logic and code can shape something useful.</p></article>
+<article class="card interest"><span class="interest-index">02</span><h3>Embedded systems</h3><p>I have used Raspberry Pi 5, ESP32 and ATmega328P in academic projects.</p></article>
+<article class="card interest"><span class="interest-index">03</span><h3>Semiconductor technology</h3><p>I am curious about VLSI and want to learn more about the semiconductor industry.</p></article>
+<article class="card interest"><span class="interest-index">04</span><h3>Human-centered engineering</h3><p>The wheelchair project got me thinking about safe mobility and remote monitoring.</p></article>
+</div></section>
+<section class="wrap section"><div class="section-head section-head-row"><div><p class="section-kicker">Selected work</p><h2>Projects with purpose</h2><p>From a wheelchair capstone to solar, sensor and Arduino builds, each project has taught me something about working through engineering challenges.</p></div><a class="text-link" href="projects.html">All projects <span aria-hidden="true">→</span></a></div><div class="projects-grid">
+<a class="tile" href="project-autonomous-wheelchair.html">
+<div class="tile-img"><img src="projects/autonomous-wheelchair/wheelchair-demo-01.png" alt="Autonomous Wheelchair for Safe Navigation and Remote Biomedical Monitoring" loading="eager"></div>
+<div class="tile-body"><p>Our four-person capstone explored an autonomous wheelchair for safer navigation and remote biomedical monitoring. We brought machine learning together with Raspberry Pi 5 and ESP32-based hardware.</p><span class="more">Read project note <b aria-hidden="true">→</b></span></div>
+</a>
+<a class="tile" href="project-atmega328p-smart-farm.html">
+<div class="tile-img"><img src="projects/atmega328p-smart-farm/farm-demo-01.png" alt="ATmega328P Smart Farm System" loading="eager"></div>
+<div class="tile-body"><p>I worked with a six-person team on a smart farm concept built around the ATmega328P. We also documented our work in an IEEE-style report.</p><span class="more">Read project note <b aria-hidden="true">→</b></span></div>
+</a>
+<a class="tile" href="project-solar-water-sprayer.html">
+<div class="tile-img"><img src="projects/solar-water-sprayer/solar-sprayer-01.jpg" alt="Solar Powered Automatic Water Sprayer for Tree" loading="eager"></div>
+<div class="tile-body"><p>A solar-powered sprayer that senses soil moisture and waters a tree automatically, so no one has to do it by hand.</p><span class="more">Read project note <b aria-hidden="true">→</b></span></div>
+</a>
+<a class="tile" href="project-temperature-controlled-fan.html">
+<div class="tile-img"><img src="projects/temperature-controlled-fan/cooling-fan-01.jpg" alt="Temperature Controlled Cooling Fan" loading="eager"></div>
+<div class="tile-body"><p>A cooling fan that adjusts its operation to the surrounding heat level using a temperature sensor.</p><span class="more">Read project note <b aria-hidden="true">→</b></span></div>
+</a>
+<a class="tile" href="project-digital-car-parking.html">
+<div class="tile-img"><img src="projects/digital-car-parking/parking-01.jpg" alt="Digital Car Parking System" loading="eager"></div>
+<div class="tile-body"><p>An automatic parking system that uses IR sensors to handle vehicle entry and exit and keep track of free slots.</p><span class="more">Read project note <b aria-hidden="true">→</b></span></div>
+</a>
+<a class="tile" href="project-unified-smart-farm.html">
+<div class="tile-img"><img src="projects/unified-smart-farm/unified-farm-01.jpg" alt="Design and Implementation of an Automated Unified Smart Farm System" loading="eager"></div>
+<div class="tile-body"><p>A low-cost smart farm built on an Arduino UNO with RFID access control, automatic livestock feeding and soil moisture-based irrigation.</p><span class="more">Read project note <b aria-hidden="true">→</b></span></div>
+</a>
+</div></section>
+<div class="section">
+<section class="wrap">
+<div class="cta reveal">
+<h2>Good engineering starts with a good question.</h2>
+<p>I would be glad to talk about a project, my studies or an internship opportunity.</p>
+<div class="btn-row"><a class="btn primary" href="contact.html">Contact me</a><a class="btn" href="assets/Akib_Rahman_CV.pdf" download>Download CV</a></div>
+</div>
+</section>
+</div>
+</main>
+<footer class="footer">
+<div class="wrap footer-inner">
+<div class="footer-primary">
+<a class="logo footer-logo" href="index.html"><span class="logo-mark">AR</span><span>Akib Rahman</span></a>
+<nav class="footer-nav" aria-label="Footer navigation"><ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="projects.html">Projects</a></li>
+<li><a href="experience.html">Experience</a></li>
+<li><a href="resume.html">Resume</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul></nav>
+<div class="footer-actions"><a href="mailto:akibrahman499@gmail.com">Email</a><a href="assets/Akib_Rahman_CV.pdf" download>CV <span aria-hidden="true">↓</span></a></div>
+</div>
+<div class="footer-bottom"><span>© 2026 Akib Rahman</span><span>Dhaka, Bangladesh</span><a class="to-top" href="#top">Back to top ↑</a></div>
+</div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,58 @@
+# Akib Rahman's engineering portfolio
+site_name: Akib Rahman
+full_name: Akib Rahman
+role: Final-year Electrical and Electronic Engineering student
+tagline: I learn about digital design and embedded systems by building projects and explaining what I find along the way.
+badge: EEE · AIUB · Class of 2027
+email: akibrahman499@gmail.com
+phone: +880 170 737 4047
+linkedin:
+location: Dhaka, Bangladesh
+university: American International University–Bangladesh (AIUB)
+university_short: AIUB
+field_short: EEE
+coursework: Focused on digital design, embedded systems and engineering fundamentals.
+footer_note: Curious engineering, carefully tested.
+year: auto
+site_url:
+profile_photo: akib-rahman.jpg
+cv_file: Akib_Rahman_CV.pdf
+
+[typing words]
+Final-year EEE student at AIUB
+Digital design and VLSI learner
+Embedded systems project builder
+Curious about semiconductor technology
+
+[about]
+I am finishing a degree in Electrical and Electronic Engineering at AIUB and expect to graduate in 2027. Lately I have been spending time on digital design and embedded systems while building my skills in VLSI, SystemVerilog, C/C++ and MATLAB.
+One of my main projects is a four-person capstone on an autonomous wheelchair for safer navigation and remote biomedical monitoring. Our team brought machine learning together with Raspberry Pi 5 and ESP32-based hardware. I also worked with a six-person group on a smart farm project built around the ATmega328P. Alongside these I have built hands-on projects including a solar-powered water sprayer, a temperature-controlled fan, a digital car parking system and an Arduino-based unified smart farm.
+I enjoy working with a team and finding a clear way to explain technical ideas. Presenting our capstone to supervisors and external evaluators helped me grow more comfortable talking through engineering work. I am now looking for an internship where I can keep learning by doing.
+
+[stats]
+3.66 | CGPA at AIUB
+2027 | expected graduation
+{projects} | documented projects
+
+[interests]
+Digital design | I enjoy figuring out how logic and code can shape something useful.
+Embedded systems | I have used Raspberry Pi 5, ESP32 and ATmega328P in academic projects.
+Semiconductor technology | I am curious about VLSI and want to learn more about the semiconductor industry.
+Human-centered engineering | The wheelchair project got me thinking about safe mobility and remote monitoring.
+
+[education]
+American International University–Bangladesh (AIUB) | BSc in Electrical and Electronic Engineering | Dhaka, Bangladesh | CGPA: 3.66 / 4.00 | Expected 2027
+St. Gregory High School and College | Higher Secondary Certificate | Dhaka, Bangladesh | GPA: 5.00 / 5.00 | Completed
+Ghorashal Pilot High School | Secondary School Certificate | Bangladesh | GPA: 4.89 / 5.00 | Completed
+
+[experience]
+Capstone | Team project collaboration | I worked with a four-person team on an autonomous wheelchair project focused on safer navigation and remote biomedical monitoring.
+Technical communication | Project presentation | We presented our capstone to supervisors and external evaluators. They described the project as technically sound with real-world potential.
+Group project | Smart farm system | Our six-person team explored an ATmega328P-based smart farm concept and documented the work in an IEEE-style report.
+
+[skills]
+Digital design | VLSI, SystemVerilog (intermediate)
+Programming & analysis | C/C++ (intermediate), MATLAB (intermediate)
+Embedded systems | Raspberry Pi 5, ESP32, ATmega328P
+EEE foundations | Circuit analysis, electrical machines, electronics, embedded systems
+Professional practice | Teamwork, technical presentations, documentation, problem solving
