@@ -61,15 +61,63 @@ string homePage() {
 }
 
 // ---------------------- RESUME PAGE ----------------------
+// The CV is written here as real page text (HTML), in the same order as the PDF.
+// The full PDF (with address, date of birth and phone) is the Download button.
 string resumePage() {
     string s = startPage("Resume", "resume.html");
-    s += pageTitle("Curriculum vitae", "A quick overview of my education and engineering projects.");
-    s += "<section class=\"wrap section resume-layout\">\n<div class=\"card resume-copy\">";
-    s += "<p class=\"resume-kicker\">" + ROLE + " · " + LOCATION + "</p>";
-    s += "<h2>" + FULL_NAME + "</h2><p>Download my CV or take a look at the preview below.</p>";
-    s += "<div class=\"resume-actions btn-row\"><a class=\"btn primary\" href=\"" + assetUrl(CV_FILE) + "\" download>Download CV <span aria-hidden=\"true\">↓</span></a>";
-    s += "<a class=\"btn\" href=\"contact.html\">Contact</a></div></div>\n";
-    s += "<div class=\"card resume-viewer\"><a class=\"resume-preview-link\" href=\"" + assetUrl(CV_FILE) + "\" target=\"_blank\" rel=\"noopener\" aria-label=\"Open the full CV PDF\"><img class=\"resume-preview\" src=\"" + assetUrl("Akib_Rahman_CV_preview.jpg") + "\" alt=\"Preview of Akib Rahman’s CV. Open the PDF for selectable text.\"></a><p class=\"resume-fallback\">Open the preview to view the full PDF or <a href=\"" + assetUrl(CV_FILE) + "\" download>download the CV</a>.</p></div>\n</section>\n";
+    s += pageTitle("Curriculum vitae", "My education, projects and skills in one place.");
+    s += "<section class=\"wrap section cv\">\n";
+
+    // top card: photo, name, line, contact, buttons
+    s += "<div class=\"card cv-head\"><div class=\"cv-photo\"><img src=\"" + assetUrl(PROFILE_PHOTO) + "\" alt=\"Portrait of " + FULL_NAME + "\"></div>";
+    s += "<div class=\"cv-head-text\"><h2>" + FULL_NAME + "</h2>";
+    s += "<p class=\"cv-line\">Electrical &amp; Electronic Engineering Student</p>";
+    s += "<p class=\"cv-tags\"><span>Circuit Design</span><span>Embedded Systems</span><span>Automation</span><span>Solar Energy</span></p>";
+    s += "<div class=\"btn-row\"><a class=\"btn primary\" href=\"" + assetUrl(CV_FILE) + "\" download>Download CV (PDF) <span aria-hidden=\"true\">↓</span></a>";
+    s += "<a class=\"btn\" href=\"mailto:" + EMAIL + "\">Email</a>";
+    if (!LINKEDIN.empty()) s += "<a class=\"btn\" href=\"" + LINKEDIN + "\" target=\"_blank\" rel=\"noopener\">LinkedIn</a>";
+    s += "</div></div></div>\n";
+
+    s += R"HTML(
+<h3 class="cv-h">Education</h3>
+<div class="card cv-edu">
+  <div class="cv-edu-row"><span class="cv-lvl">B.Sc</span><div><strong>Electrical and Electronic Engineering (EEE)</strong><br>American International University-Bangladesh (AIUB), Dhaka</div><div class="cv-meta">Expected graduation: 2027<br>CGPA: 3.66 out of 4</div></div>
+  <div class="cv-edu-row"><span class="cv-lvl">H.S.C</span><div><strong>Science Background</strong><br>St. Gregory’s High School and College, Dhaka</div><div class="cv-meta">2022<br>GPA: 5.00 out of 5.00</div></div>
+  <div class="cv-edu-row"><span class="cv-lvl">S.S.C</span><div><strong>Science Background</strong><br>Ghorashal Pilot High School, Narsingdi</div><div class="cv-meta">2020<br>GPA: 4.89 out of 5.00</div></div>
+</div>
+
+<h3 class="cv-h">Projects</h3>
+<div class="cv-grid">
+  <div class="card cv-item"><strong>Digital Voting Machine</strong><p>Built an electronic voting system that scans NID cards to automatically verify voters, aimed at making the voting process secure and reliable.</p></div>
+  <div class="card cv-item"><strong>Smart Agriculture Model</strong><p>Designed and assembled a smart farm prototype with an automatic irrigation setup, a food dispenser and an RFID card system to secure the farm entrance.</p></div>
+  <div class="card cv-item"><strong>Ultrasound Sonar &amp; RFID Access</strong><p>Developed an Arduino-based ultrasound sonar system integrated with an RFID access and control mechanism.</p></div>
+  <div class="card cv-item"><strong>Text-to-Speech System</strong><p>Built a MATLAB-based project that converts written text into spoken audio using text-to-speech techniques.</p></div>
+</div>
+<p class="cv-more"><a href="projects.html">See more project write-ups →</a></p>
+
+<h3 class="cv-h">Achievements</h3>
+<div class="card cv-item"><strong>Poster Presentation Competition (as Author)</strong><p>Bangladesh Youth Nuclear Congress (BYNC), as part of I4N x INNOVENTURE Bangladesh 2026</p></div>
+
+<h3 class="cv-h">Extra-Curricular Activities</h3>
+<ul class="card cv-list">
+  <li>Attended National Semiconductor Symposium &amp; BEAR Summit 2026</li>
+  <li>Attended an industrial tour to PGCB (Power Grid Company of Bangladesh), organized by AIUB</li>
+  <li>Regularly attend engineering seminars at AIUB to keep up with industry trends beyond the classroom syllabus</li>
+  <li>Actively involved in organizing student activities, documentation and team leading</li>
+</ul>
+
+<h3 class="cv-h">Skills</h3>
+<div class="card cv-skills">
+  <div><strong>Technical Skills</strong><span>Circuit design, microcontrollers and RFID, electronics engineering, building solar energy setups</span></div>
+  <div><strong>Programming</strong><span>C/C++ (Intermediate), MATLAB</span></div>
+  <div><strong>Simulation Tools</strong><span>Multisim, AutoCAD, CST Studio Suite, IBM SPSS</span></div>
+  <div><strong>Soft Skills</strong><span>Paperwork and documentation, organizing events, leading teams, effective communication</span></div>
+</div>
+
+<h3 class="cv-h">Reference</h3>
+<div class="card cv-item"><strong>Professor Dr. Md. Saniat Rahman Zishan</strong><p>Director, Faculty of Engineering (FE)<br>American International University-Bangladesh (AIUB)</p></div>
+)HTML";
+    s += "</section>\n";
     s += ctaHtml();
     s += footerHtml();
     return s;

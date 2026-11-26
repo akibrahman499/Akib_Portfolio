@@ -6,7 +6,7 @@ tagline: I learn about digital design and embedded systems by building projects 
 badge: EEE · AIUB · Class of 2027
 email: akibrahman499@gmail.com
 phone: +880 170 737 4047
-linkedin:
+linkedin: https://www.linkedin.com/in/akib-rahman-415326428/
 location: Dhaka, Bangladesh
 university: American International University–Bangladesh (AIUB)
 university_short: AIUB
